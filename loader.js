@@ -1,6 +1,6 @@
 class Player {
     constructor() {
-        this.audioBasePath = '/src/audio/chunks/'
+        this.audioBasePath = '/SwapReading/audio/chunks/'
 
         this.audioStorage = []
         this.audioStorageIndex = 0;
