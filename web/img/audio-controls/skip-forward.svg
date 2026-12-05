@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Skip forward">
+  <title>Skip forward</title>
+  <path fill="currentColor" d="M5 5v14l10-7z"/>
+  <rect fill="currentColor" x="17" y="5" width="2.5" height="14" rx="1"/>
+</svg>
