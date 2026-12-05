@@ -5,8 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
     <title>French Reading</title>
-    <link rel="preload" href="/web/img/audio-controls/play.svg" as="image" type="image/svg+xml" crossorigin>
-    <link rel="preload" href="/web/img/audio-controls/pause.svg" as="image" type="image/svg+xml" crossorigin>
+    <link rel="preload" href="/img/audio-controls/play.svg" as="image" type="image/svg+xml" crossorigin>
+    <link rel="preload" href="/img/audio-controls/pause.svg" as="image" type="image/svg+xml" crossorigin>
     <style>
         :root {
             color-scheme: dark;
@@ -185,10 +185,10 @@
             /* color: var(--text); */
             /* font-size: 25px;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28); */
-            --mask-play: url(/web/img/audio-controls/play.svg);
-            --mask-pause: url(/web/img/audio-controls/pause.svg);
-            --mask-rewind: url(/web/img/audio-controls/rewind.svg);
-            --mask-fast-forward: url(/web/img/audio-controls/fast-forward.svg);
+            --mask-play: url(/img/audio-controls/play.svg);
+            --mask-pause: url(/img/audio-controls/pause.svg);
+            --mask-rewind: url(/img/audio-controls/rewind.svg);
+            --mask-fast-forward: url(/img/audio-controls/fast-forward.svg);
         }
         .control-button.playpause {
             background: var(--controls);
@@ -217,7 +217,7 @@
         /* .control-button.play {
             width: 66px;
             height: 66px;
-            mask: url(/web/img/audio-controls/play.svg) center/50% no-repeat;
+            mask: url(/img/audio-controls/play.svg) center/50% no-repeat;
             background: var(--text);
         } */
 
@@ -256,8 +256,8 @@
         }
     </style>
 
-    <script src="/web/loader.js"></script>
-    <script src="/web/main.js"></script>
+    <script src="/loader.js"></script>
+    <script src="/main.js"></script>
 </head>
 
 <body>
@@ -292,11 +292,11 @@
             <button class="control-button skipb" aria-label="Skip back 5 seconds"></button>
             </div>
 
-            <!-- <img class="control-button play" aria-label="Play or pause" src="/web/img/audio-controls/play.svg" /> -->
+            <!-- <img class="control-button play" aria-label="Play or pause" src="/img/audio-controls/play.svg" /> -->
             <button class="control-button playpause play" aria-label="Play or pause", onclick="onPlayPauseClick(this)"></button>
 
             <div class="skip-group">
-                <!-- <img class="control-button small" aria-label="Skip forward 5 seconds" src="/web/img/audio-controls/fast-forward.svg" /> -->
+                <!-- <img class="control-button small" aria-label="Skip forward 5 seconds" src="/img/audio-controls/fast-forward.svg" /> -->
                 <button class="control-button skipf" aria-label="Skip forward 5 seconds"></button>
                 <button class="speed-button" aria-label="Set playback speed">1×</button>
             </div>
