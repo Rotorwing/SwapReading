@@ -67,7 +67,7 @@ class Player {
     async loadChapter(chapterNumber) {
         try {
             const chapterStr = chapterNumber.toString().padStart(2, '0')
-            const response = await fetch("/src/chapters_chunked/chapter"+chapterStr);
+            const response = await fetch("/SwapReading/chapters_chunked/chapter"+chapterStr);
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             return await response.text().then((text) => {
                 return new Chapter(text)
