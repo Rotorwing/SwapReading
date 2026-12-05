@@ -1,0 +1,15 @@
+name: aienv
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python==3.12
+  - pip
+  # - libstdcxx~=12.4.0 # Needed to load espeak correctly. Try removing this if you're facing issues with Espeak fallback. 
+  - pip:
+      - kokoro>=0.9.4
+      - soundfile
+      - misaki[en]
+      - ipython
+      - pypdf
+      - pymupdf
